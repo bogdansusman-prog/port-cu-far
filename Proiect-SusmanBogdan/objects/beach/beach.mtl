@@ -1,0 +1,8 @@
+newmtl sand
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Ns 32
+map_Kd sand_diff.png
+map_Ks sand_spec.png
+map_Ka sand_diff.png

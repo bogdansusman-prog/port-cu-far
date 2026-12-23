@@ -1,0 +1,35 @@
+newmtl tavern_m3
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd pirate_tavern__lambert6SG_baseColor.png
+map_Ka pirate_tavern__lambert6SG_baseColor.png
+map_Ks spec_low.png
+
+newmtl tavern_m0
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd pirate_tavern__lambert3SG_baseColor.png
+map_Ka pirate_tavern__lambert3SG_baseColor.png
+map_Ks spec_low.png
+
+newmtl tavern_m1
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd pirate_tavern__lambert4SG_baseColor.png
+map_Ka pirate_tavern__lambert4SG_baseColor.png
+map_Ks spec_low.png
+
+newmtl tavern_m2
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd pirate_tavern__lambert5SG_baseColor.png
+map_Ka pirate_tavern__lambert5SG_baseColor.png
+map_Ks spec_low.png

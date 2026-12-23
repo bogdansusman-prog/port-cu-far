@@ -1,0 +1,17 @@
+newmtl cutting_board_m0
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd cutting_board_with_fish__Fish_baseColor.png
+map_Ka cutting_board_with_fish__Fish_baseColor.png
+map_Ks spec_low.png
+
+newmtl cutting_board_m1
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd cutting_board_with_fish__Desk_baseColor.png
+map_Ka cutting_board_with_fish__Desk_baseColor.png
+map_Ks spec_low.png

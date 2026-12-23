@@ -1,0 +1,62 @@
+newmtl house_b_ayvon_taxtalari
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd AYVON_TAXTALARI_diffuse_b.png
+map_Ka AYVON_TAXTALARI_diffuse_b.png
+map_Ks spec_low.png
+
+newmtl house_b_deraza_ramkalari
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd DERAZA_RAMKALARI_diffuse_b.png
+map_Ka DERAZA_RAMKALARI_diffuse_b.png
+map_Ks spec_low.png
+
+newmtl house_b_eshik_va_ayvon
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd ESHIK_VA_AYVON_diffuse_b.png
+map_Ka ESHIK_VA_AYVON_diffuse_b.png
+map_Ks spec_low.png
+
+newmtl house_b_mori_va_detallar
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd MORI_VA_DETALLAR_diffuse_b.png
+map_Ka MORI_VA_DETALLAR_diffuse_b.png
+map_Ks spec_low.png
+
+newmtl house_b_tom_bulorlari
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd TOM_BULORLARI_diffuse_b.png
+map_Ka TOM_BULORLARI_diffuse_b.png
+map_Ks spec_low.png
+
+newmtl house_b_tom_kerpichlari
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd TOM_KERPICHLARI_diffuse_b.png
+map_Ka TOM_KERPICHLARI_diffuse_b.png
+map_Ks spec_low.png
+
+newmtl house_b_uy_devori
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd UY_DEVORI_diffuse_b.png
+map_Ka UY_DEVORI_diffuse_b.png
+map_Ks spec_low.png

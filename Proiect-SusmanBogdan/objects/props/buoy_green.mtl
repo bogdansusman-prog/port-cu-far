@@ -1,0 +1,8 @@
+newmtl buoy_green_m5
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd ships_pack_sea__Green_Buoy_texture_baseColor.png
+map_Ka ships_pack_sea__Green_Buoy_texture_baseColor.png
+map_Ks spec_low.png

@@ -1,0 +1,8 @@
+newmtl hut5
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd M_Barakalar_baseColor.png
+map_Ka M_Barakalar_baseColor.png
+map_Ks spec_low.png

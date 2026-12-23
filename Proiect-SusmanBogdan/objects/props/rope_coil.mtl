@@ -1,0 +1,8 @@
+newmtl rope_coil_m0
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd rope_coil_m0_color.png
+map_Ka rope_coil_m0_color.png
+map_Ks spec_low.png

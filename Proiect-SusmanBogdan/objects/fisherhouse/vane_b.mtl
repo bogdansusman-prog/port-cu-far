@@ -1,0 +1,8 @@
+newmtl vane_b_mori_va_detallar
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 16
+map_Kd MORI_VA_DETALLAR_diffuse_b.png
+map_Ka MORI_VA_DETALLAR_diffuse_b.png
+map_Ks spec_low.png

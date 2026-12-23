@@ -1,0 +1,12 @@
+# Blender 5.3.0 MTL File: 'Location.blend'
+# www.blender.org
+
+newmtl Glass.001
+Ns 63.999992
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_d Glass_baseColor.png

@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.pdb
+*.ilk
+*.obj.tmp
+*.user
+*.idb
+*.ipch
+*.tlog
+
+# Executabilul se pune la GitHub Releases, nu in repo
+*.exe
+
+# Fisiere temporare
+*.bak*
+*.orig

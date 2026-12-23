@@ -1,0 +1,8 @@
+newmtl crate_stack_m0
+Ka 1 1 1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 16
+map_Kd fish_crate_empty__13_-_Default_baseColor.png
+map_Ka fish_crate_empty__13_-_Default_baseColor.png
+map_Ks spec_low.png

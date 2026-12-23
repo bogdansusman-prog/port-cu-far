@@ -1,0 +1,18 @@
+newmtl road
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 24
+map_Kd cobble_road.png
+map_Ka cobble_road.png
+map_Ks spec_low.png
+
+newmtl plaza
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 24
+map_Kd cobble_plaza.png
+map_Ka cobble_plaza.png
+map_Ks spec_low.png
+
